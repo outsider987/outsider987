@@ -83,4 +83,4 @@ Contributing upstream bug fixes to the Harvester UI Extension (Vue-based dashboa
 * **GitHub:** [@outsider987](https://github.com/outsider987)
 * **Portfolio:** [outsider987.github.io/victor-site](https://outsider987.github.io/victor-site/)
 * **LinkedIn:** [linkedin.com/in/yao-hsien-chang](https://linkedin.com/in/yao-hsien-chang)
-* **Email:** [t790219520@gmail.com](mailto:t790219520@gmail.com)
+* **Email:** [t7902195204@gmail.com](mailto:t7902195204@gmail.com)
